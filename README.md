@@ -17,12 +17,12 @@ I became a developer out of curiosity, and I still enjoy running into a new
 problem and working through it one commit at a time.
 
 <p>
-  <a href="https://osama.live"><img height="48" src="https://img.shields.io/badge/🌐_osama.live-Website-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Website: osama.live"/></a>
+  <a href="https://osama.live"><img width="343" src="https://img.shields.io/badge/🌐_osama.live-Website-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Website: osama.live"/></a>
 </p>
 <p>
-  <a href="https://www.linkedin.com/in/osama-thabit-mohammed/"><img height="38" src="https://img.shields.io/badge/in-LinkedIn-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:osamataher306@outlook.com"><img height="38" src="https://img.shields.io/badge/%40-Email-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Email"/></a>&nbsp;
-  <a href="https://drive.google.com/file/d/1j1L8Dflj5OqbhbgQa4h1rp5LNSxOe1zk/view"><img height="38" src="https://img.shields.io/badge/CV-Resume-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Resume"/></a>
+  <a href="https://www.linkedin.com/in/osama-thabit-mohammed/"><img width="175" src="https://img.shields.io/badge/in-LinkedIn-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:osamataher306@outlook.com"><img width="137" src="https://img.shields.io/badge/%40-Email-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Email"/></a>&nbsp;
+  <a href="https://drive.google.com/file/d/1j1L8Dflj5OqbhbgQa4h1rp5LNSxOe1zk/view"><img width="159" src="https://img.shields.io/badge/CV-Resume-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Resume"/></a>
 </p>
 
 <br clear="right"/>
