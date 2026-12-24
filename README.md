@@ -1,94 +1,61 @@
-<div align="center">
+<a href="https://osama.live"><img src="assets/banner.svg" width="100%" alt="أسامة. I build the software behind the counter. Osama Thabit, full-stack engineer in Jeddah."/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0500,50:B8341E,100:1a0500&height=220&section=header&text=OSAMA%20THABIT&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Full-Stack&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
-
-</div>
+<br/>
 
 <img align="right" width="300" src="assets/goku.gif" alt="Goku powering up"/>
 
-### Hi 
+### Hi
 
-<a href="https://osama.live" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=B8341E&vCenter=true&width=460&height=44&lines=Full-Stack+Software+Engineer;C%23+%2F+.NET+%C2%B7+Vue+%2B+TypeScript;ERP+systems+that+don%27t+break+at+2am;Based+in+Riyadh+%F0%9F%87%B8%F0%9F%87%A6;Powered+by+coffee+and+Ctrl%2BZ+%E2%98%95" alt="Typing intro"/>
+<a href="https://osama.live">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Alexandria&weight=600&size=22&duration=2600&pause=1100&color=E8A9C3&vCenter=true&width=420&height=44&lines=Software+Engineer;API+Integration+Expert;Problem+Solver;Tech+Enthusiast;ERP+Systems+Specialist;Based+in+Jeddah+%F0%9F%87%B8%F0%9F%87%A6"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Alexandria&weight=600&size=22&duration=2600&pause=1100&color=7B2D52&vCenter=true&width=420&height=44&lines=Software+Engineer;API+Integration+Expert;Problem+Solver;Tech+Enthusiast;ERP+Systems+Specialist;Based+in+Jeddah+%F0%9F%87%B8%F0%9F%87%A6" alt="Software Engineer, API Integration Expert, Problem Solver, Tech Enthusiast, ERP Systems Specialist, based in Jeddah"/>
+  </picture>
 </a>
 
-I build **ERP systems**, desktop tools, and web apps — from C#/.NET back-office
-software to Vue + TypeScript front-ends.
+I became a developer out of curiosity, and I still enjoy running into a new
+problem and working through it one commit at a time.
 
 <p>
-  <a href="https://osama.live" target="_blank"><img height="48" src="https://img.shields.io/badge/🌐_osama.live-Website-B8341E?style=for-the-badge&labelColor=1a0500" alt="Website"/></a>
+  <a href="https://osama.live"><img height="48" src="https://img.shields.io/badge/🌐_osama.live-Website-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Website: osama.live"/></a>
 </p>
 <p>
-  <a href="https://www.linkedin.com/in/osama-thabit-mohammed/"><img height="38" src="https://img.shields.io/badge/in-LinkedIn-0077B5?style=for-the-badge&labelColor=1a0500" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:osamataher306@outlook.com"><img height="38" src="https://img.shields.io/badge/%40-Email-0078D4?style=for-the-badge&labelColor=1a0500" alt="Email"/></a>&nbsp;
-  <a href="https://drive.google.com/file/d/1j1L8Dflj5OqbhbgQa4h1rp5LNSxOe1zk/view"><img height="38" src="https://img.shields.io/badge/CV-Resume-B8341E?style=for-the-badge&labelColor=1a0500" alt="Resume"/></a>
+  <a href="https://www.linkedin.com/in/osama-thabit-mohammed/"><img height="38" src="https://img.shields.io/badge/in-LinkedIn-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:osamataher306@outlook.com"><img height="38" src="https://img.shields.io/badge/%40-Email-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Email"/></a>&nbsp;
+  <a href="https://drive.google.com/file/d/1j1L8Dflj5OqbhbgQa4h1rp5LNSxOe1zk/view"><img height="38" src="https://img.shields.io/badge/CV-Resume-7B2D52?style=for-the-badge&labelColor=2B1E29" alt="Resume"/></a>
 </p>
 
 <br clear="right"/>
 
-<div align="center">
+## About me
 
-### *"One Rose 🌹 for a living person<br/>is better than a bouquet of roses 💐 on his grave."*
+- **What I do:** I take a system from the first sketch to the database, for the web, the desktop and Android.
+- **Experience:** over three years across the front end and the back end, mostly on web portals and business software.
+- **Education:** a bachelor's degree in Information Technology from the University of Science & Technology in Aden, Yemen.
+- **Now:** in Jeddah, and open to work.
 
-</div>
+## What I work with
 
-<br/>
+<p align="center">
+  <img src="assets/receipt.webp" width="620" alt="A till receipt. What you see: Vue, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML and CSS. Behind the scenes: C#, ASP.NET Core, SignalR, C++, PHP, Docker. Where data is kept: SQL Server, MySQL, Redis. On the desktop: WinForms, DevExpress. On Android: Kotlin. Every day: Git, Linux, Bash, Postman, VS Code, Visual Studio. Total: one complete system."/>
+</p>
 
-## 🛠️ Tech Stack
+## Contributions
 
-<table width="100%">
-<tr>
-<th width="33%">⚙️ Backend &amp; Data</th>
-<th width="33%">🎨 Frontend</th>
-<th width="33%">🧰 Daily Tools</th>
-</tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,docker,redis,mysql&perline=3&theme=dark" alt="C#, C++, .NET, Docker, Redis, MySQL"/></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=vue,ts,js,bootstrap,html,css&perline=3&theme=dark" alt="Vue, TypeScript, JavaScript, Bootstrap, HTML, CSS"/></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=git,bash,linux,postman,vscode,visualstudio&perline=3&theme=dark" alt="Git, Bash, Linux, Postman, VS Code, Visual Studio"/></td>
-</tr>
-</table>
-
-<br/>
-
-## 🏢 What I Build
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💼 ERP & Business Systems
-Inventory, invoicing, reporting and workflow tools built in C#/.NET with
-SQL Server / MySQL — designed for teams who need software that just works,
-every single shift.
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Web & Portfolio
-Front-ends built with Vue, TypeScript and Bootstrap — including my own site,
-**[osama.live](https://osama.live)** — clean, fast, and no bloat.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img alt="Contribution snake animation" src="https://raw.githubusercontent.com/osamasu/osamasu/output/github-snake-dark.svg"/>
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/osamasu/osamasu/output/github-snake-dark.svg" alt="A snake eating my contribution graph"/>
+</p>
 
 <br/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0500,50:B8341E,100:1a0500&height=120&section=footer&animation=fadeIn" width="100%"/>
+### One rose 🌹 for someone still alive<br/>is better than a whole bouquet 💐 on their grave.
 
-**[osama.live](https://osama.live) · Open to work in Riyadh · Let's build something worth shipping**
+<p dir="rtl">وردة واحدة لإنسان على قيد الحياة أفضل من باقة كاملة على قبره.</p>
 
 </div>
+
+<br/>
+
+<a href="https://osama.live"><img src="assets/website.svg" width="100%" alt="My projects live on my website. Visit osama.live"/></a>
